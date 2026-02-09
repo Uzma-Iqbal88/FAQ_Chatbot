@@ -1,0 +1,46 @@
+[
+    {
+        "question": "What is Python?",
+        "answer": "Python is a high-level, interpreted programming language known for its readability and versatility."
+    },
+    {
+        "question": "How do I install libraries in Python?",
+        "answer": "You can use pip, the package installer for Python. For example: 'pip install package_name'."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "NLP (Natural Language Processing) is a branch of AI that helps computers understand, interpret, and generate human language."
+    },
+    {
+        "question": "What is TF-IDF?",
+        "answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It evaluates how important a word is to a document relative to a collection of documents."
+    },
+    {
+        "question": "What is Cosine Similarity?",
+        "answer": "It is a mathematical metric used to measure how similar two text documents are, regardless of their size."
+    },
+    {
+        "question": "How does this chatbot work?",
+        "answer": "I use TF-IDF to turn your words into numbers and Cosine Similarity to find the best match in my database."
+    },
+    {
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a subset of AI that allows systems to learn and improve from experience without being explicitly programmed."
+    },
+    {
+        "question": "What is Streamlit?",
+        "answer": "Streamlit is a powerful Python library used to create beautiful, interactive web apps for data science and ML projects."
+    },
+    {
+        "question": "Who created you?",
+        "answer": "I was created by an AI Engineer as part of an Internship project to demonstrate NLP techniques."
+    },
+    {
+        "question": "What are stopwords?",
+        "answer": "Stopwords are common words like 'is', 'the', and 'at' that are often removed during NLP preprocessing to focus on the important keywords."
+    },
+    {
+        "question": "What is Lemmatization?",
+        "answer": "Lemmatization is the process of reducing a word to its base or dictionary form (e.g., 'rocks' becomes 'rock')."
+    }
+]
